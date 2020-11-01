@@ -16,8 +16,8 @@
 
 ## Оценка удельного объема информации, хранимой в модели
 Поля: 
-_id: ObjectId
-login, password,Role,fio - String
+_id: ObjectId <br>
+login, password,Role,fio - String<br>
 Balance - int
 
 ## Графическое представление модели данных Задание
@@ -39,10 +39,10 @@ Balance - int
 
 ## Оценка удельного объема информации, хранимой в модели
 Поля: 
-_id: ObjectId
-WorkerId, EmployerId, CurrStatus, Task, SolutionLink - String
-Price - Integer
-CreationDate, FinishDate - Date
+_id: ObjectId<br>
+WorkerId, EmployerId, CurrStatus, Task, SolutionLink - String<br>
+Price - Integer<br>
+CreationDate, FinishDate - Date<br>
 ApplicantsList - Array <String>
 
 ## Графическое представление модели данных Комментарий
@@ -58,7 +58,7 @@ ApplicantsList - Array <String>
 
 ## Оценка удельного объема информации, хранимой в модели
 Поля: 
-_id - ObjectId
+_id - ObjectId<br>
 OwnerId, AuthorId, Text - String
 
 ## Графическое представление модели данных Транзакция
@@ -73,9 +73,9 @@ OwnerId, AuthorId, Text - String
 * Value - Сумма операции
 
 ## Оценка удельного объема информации, хранимой в модели
-Поля: 
-_id: ObjectId
-FromId, ToId - String
+Поля: <br>
+_id: ObjectId<br>
+FromId, ToId - String<br>
 Value - int
 
 
