@@ -21,7 +21,7 @@ login, password,Role,fio - String
 Balance - int
 
 ## Графическое представление модели данных Задание
-<img src="https://i.ibb.co/wgwG5nP/image.png" alt="image" border="0">
+<img src="https://i.ibb.co/WpHSSPJ/image.png" alt="image" border="0">
 
 ## Описание назначений коллекций, типов данных и сущностей.
 Коллекция хранит созданные задания.<br>
@@ -34,13 +34,16 @@ Balance - int
 * CreationDate - Дата создания задания
 * FinishDate - Дата выполнения задания
 * Price - Цена выставленная за выполнение задания
+* ApplicantsList - лист претендентов на выполнение задачи
+* SolutionLink - ссылка на решение, которое отправляет фрилансер
 
 ## Оценка удельного объема информации, хранимой в модели
 Поля: 
 _id: ObjectId
-WorkerId, EmployerId, CurrStatus, Task - String
+WorkerId, EmployerId, CurrStatus, Task, SolutionLink - String
 Price - Integer
 CreationDate, FinishDate - Date
+ApplicantsList - Array <String>
 
 ## Графическое представление модели данных Комментарий
 <img src="https://i.ibb.co/DpXcF3W/image.png" alt="image" border="0">
@@ -80,10 +83,6 @@ Value - int
 Рост объема информации будет прямолинейно-зависимым от количества объектов, что обуславливается тем, что каждый объект является обособленной сущностью. 
 
 ## Избыточность модели
-В данной модели избыточными данными можно выделить: 
-В коллекции Task: workerId, employerId - как связующие элементы
-В коллекции Comment: workerId, employerId - как связующие элементы
-В каждой коллекции представленной модели поле _id, как обязательное для БД на основе MongoDB
-В данной модели отсутствуют повторяемые объекты коллекций, что положительно сказывается на избыточности модели.
+
 
 ## Примеры запросов к модели
