@@ -65,6 +65,7 @@ Total size: 8+8=**16B**
    * Transaction - N * 2 * 12B
    * :ADD_TASK - N * 3 * 8B
    * :HAS_TASK - N * 3 * 8B
+
 Занимаемый чистый объем - **N * 545B**
 2. Фактический объем:
    * User - N * 83B
