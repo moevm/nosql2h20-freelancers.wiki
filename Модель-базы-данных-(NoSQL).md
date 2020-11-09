@@ -135,8 +135,25 @@ db.comms.insertOne(
     'AuthorId': "fgfytr454kk47",
     'Text': "Хороший пользователь. 10/10"
 )<br>
-Пополнить балланс
-Отображение всех активных тасок
-Отображение тасок 1 пользователя
-Отображение комментариев о пользователе
-Изменение статуса таски
+Пополнить баланс:<br>
+db.users.update(
+   '_id': id, 
+    'balance': 500
+)<br>
+Отображение всех активных тасок:<br>
+db.tasks.find(
+    CurrStatus: "Active"
+)<br>
+Отображение тасок 1 пользователя:<br>
+db.tasks.find(
+    WorkerId: "sdf332dswr4e"
+)<br>
+Отображение комментариев о пользователе:<br>
+db.comms.find(
+    OwnerId: "sdf332dswr4e"
+)<br>
+Изменение статуса таски:<br>
+db.tasks.update(
+    '_id': id, 
+    'CurrStatus': "Active"
+)<br>
