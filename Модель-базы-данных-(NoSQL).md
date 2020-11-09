@@ -105,7 +105,7 @@ db.users.insertOne(
     'pass': "qwerty123",
     'fio': "Policy Tribunal",
     'balance': 0
-)
+)<br>
 
 Добавление таски:<br>
 db.tasks.insertOne(
@@ -119,7 +119,7 @@ db.tasks.insertOne(
     'Price': 800,
     'ApplicantsList': [""],
     'SolutionLink': "",
-)
+)<br>
 
 Добавление транзакции:<br>
 db.transactions.insertOne(
@@ -127,14 +127,14 @@ db.transactions.insertOne(
     'FromId': "af1224df32dfd", 
     'ToId': "fgfytr454kk47",
     'Value': 700
-)
+)<br>
 Добавление комментария:<br>
 db.comms.insertOne(
    '_id': id, 
     'OwnerId': "af1224df32dfd", 
     'AuthorId': "fgfytr454kk47",
     'Text': "Хороший пользователь. 10/10"
-)
+)<br>
 Пополнить балланс
 Отображение всех активных тасок
 Отображение тасок 1 пользователя
