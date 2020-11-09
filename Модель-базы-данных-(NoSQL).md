@@ -16,8 +16,13 @@
 ## Оценка удельного объема информации, хранимой в модели
 Поля: 
 _id: ObjectId <br>
-login, password,Role,fio - String<br>
-Balance - int
+login, password,fio - String<br>
+Balance - int<br>
+Оценка объема Пусть строки в среднем используют 25 байт. Дата занимает 8 байт. <br>
+Чистый объем:<br> 
+25 + 25 + 25 + 8 = 83
+Фактический объем:<br>
+25 + 25 + 25 + 8 + 12(_id)= 95
 
 ## Графическое представление модели данных Задание
 <img src="https://i.ibb.co/WpHSSPJ/image.png" alt="image" border="0">
@@ -43,6 +48,11 @@ WorkerId, EmployerId, CurrStatus, Task, SolutionLink - String<br>
 Price - Integer<br>
 CreationDate, FinishDate - Date<br>
 ApplicantsList - Array <String>
+Оценка объема Пусть строки в среднем используют 25 байт. Дата занимает 8 байт. n- кол-во заявок.  <br>
+Чистый объем:<br> 
+25 *5 + 8 + 8*2 + 25*n = 149+ 25n
+Фактический объем:<br>
+25 *5 + 8 + 8*2 + 25*n + 12(_id)= 161+ 25n
 
 ## Графическое представление модели данных Комментарий
 <img src="https://i.ibb.co/DpXcF3W/image.png" alt="image" border="0">
@@ -59,6 +69,7 @@ ApplicantsList - Array <String>
 Поля: 
 _id - ObjectId<br>
 OwnerId, AuthorId, Text - String
+Оценка объема Пусть строки в среднем используют 25 байт. Дата занимает 8 байт. <br>
 
 ## Графическое представление модели данных Транзакция
 <img src="https://i.ibb.co/ZLY3Sfm/image.png" alt="image" border="0">
@@ -76,12 +87,14 @@ OwnerId, AuthorId, Text - String
 _id: ObjectId<br>
 FromId, ToId - String<br>
 Value - int
+Оценка объема Пусть строки в среднем используют 25 байт. Дата занимает 8 байт. <br>
+Чистый объем:<br> 
+25 *2 + 8 = 58
+Фактический объем:<br>
+25 *2 + 8 + 12(_id)= 70
 
 
 ## Оценка роста объема информации с увеличением количества объектов
 Рост объема информации будет прямолинейно-зависимым от количества объектов, что обуславливается тем, что каждый объект является обособленной сущностью. 
-
-## Избыточность модели
-
 
 ## Примеры запросов к модели
