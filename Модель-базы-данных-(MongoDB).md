@@ -1,4 +1,4 @@
-# Модель данных (MongoDB)
+# Модель данных
 
 ## Графическое представление модели данных Пользователь
 <img src="https://i.ibb.co/Dw8Hhb8/image.png" alt="image" border="0">
