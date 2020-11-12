@@ -93,3 +93,24 @@ Total size: 8+8=**16B**
 3. Подсчёт общего числа пользователей
 
   `MATCH (n:USER) RETURN count(n) as count`
+
+## Графическое представление модели данных (SQL)
+<img src="https://i.ibb.co/SRCSsWy/Screenshot-5.png" alt="Screenshot-5" border="0">
+
+## Примеры запросов к модели (SQL)
+1. Добавление пользователя:<br>
+  INSERT INTO User (_id, Login, Password, FIO, Balance)<br>
+  VALUES ("123", "policy", "qwerty123", "Policy Tribunal", 0);<br><br>
+2. Добавление комментария:<br>
+  INSERT INTO Comment (_id, OwnerId, AuthorId, Text)<br>
+  VALUES ("123", "af1224df32dfd", "fgfytr454kk47", "Хороший пользователь. 10/10");<br><br>
+3. Пополнить баланс:<br>
+  UPDATE Users SET balance = 500 WHERE _id= af1224df32dfd;<br><br>
+4. Отображение всех активных тасок:<br>
+  SELECT * FROM Task<br>
+  WHERE CurrStatus = 'Active';<br>
+<br>
+
+По сравнению с NoSQL бд, для SQL требуется больше памяти на хранение, которое используется для связи таблиц. Соответственно, темп рост затрат по памяти для SQL модели будет больше, чем для NoSQL.
+Написание SQL-запросов занимает больше времени, чем написание аналогичных NoSQL-запросов
+Выполнение SQL-запроса занимает дольше времени, чем выполнение NoSQL-запроса
