@@ -1,4 +1,5 @@
-Диаграмма Use case:
+## Диаграмма Use case
+
 https://www.figma.com/file/pW5752bqXAgYuXZnkmjrZW/Usecase?node-id=0%3A1
 
 Для просмотра требуется войти в Figma через Google-аккаунт, так же у Figma есть в правом верхнем углу кнопка Present, для симуляции интерфейса системы, в режиме Prototype (в правом меню и сверху) можно посмотреть переходы между экранами)
