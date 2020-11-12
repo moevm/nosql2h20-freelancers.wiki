@@ -98,16 +98,18 @@ Value - int
 Рост объема информации будет прямолинейно-зависимым от количества объектов, что обуславливается тем, что каждый объект является обособленной сущностью. 
 
 ## Примеры запросов к модели
-Добавление пользователя:<br>
+1. Добавление пользователя
+```
 db.users.insertOne(
    '_id': id, 
     'login': "policy", 
     'pass': "qwerty123",
     'fio': "Policy Tribunal",
     'balance': 0
-)<br>
-
-Добавление таски:<br>
+)
+```
+2. Добавление таски
+```
 db.tasks.insertOne(
    '_id': id, 
     'WorkerId': "af1224df32dfd", 
@@ -119,60 +121,82 @@ db.tasks.insertOne(
     'Price': 800,
     'ApplicantsList': [""],
     'SolutionLink': "",
-)<br>
-
-Добавление транзакции:<br>
+)
+```
+3. Добавление транзакции
+```
 db.transactions.insertOne(
    '_id': id, 
     'FromId': "af1224df32dfd", 
     'ToId': "fgfytr454kk47",
     'Value': 700
-)<br>
-Добавление комментария:<br>
+)
+```
+4. Добавление комментария
+```
 db.comms.insertOne(
    '_id': id, 
     'OwnerId': "af1224df32dfd", 
     'AuthorId': "fgfytr454kk47",
     'Text': "Хороший пользователь. 10/10"
-)<br>
-Пополнить баланс:<br>
+)
+```
+5. Пополнить баланс
+```
 db.users.update(
    '_id': id, 
     'balance': 500
-)<br>
-Отображение всех активных тасок:<br>
+)
+```
+6. Отображение всех активных тасок
+```
 db.tasks.find(
     CurrStatus: "Active"
-)<br>
-Отображение тасок 1 пользователя:<br>
+)
+```
+7. Отображение тасок 1 пользователя
+```
 db.tasks.find(
     WorkerId: "sdf332dswr4e"
-)<br>
-Отображение комментариев о пользователе:<br>
+)
+```
+8. Отображение комментариев о пользователе
+```
 db.comms.find(
     OwnerId: "sdf332dswr4e"
-)<br>
-Изменение статуса таски:<br>
+)
+```
+9. Изменение статуса таски
+```
 db.tasks.update(
     '_id': id, 
     'CurrStatus': "Active"
-)<br>
+)
+```
 
 ## Графическое представление модели данных (SQL)
 <img src="https://i.ibb.co/SRCSsWy/Screenshot-5.png" alt="Screenshot-5" border="0">
 
 ## Примеры запросов к модели (SQL)
-Добавление пользователя:<br>
-INSERT INTO User (_id, Login, Password, FIO, Balance)<br>
-VALUES ("123", "policy", "qwerty123", "Policy Tribunal", 0);<br><br>
-Добавление комментария:<br>
-INSERT INTO Comment (_id, OwnerId, AuthorId, Text)<br>
-VALUES ("123", "af1224df32dfd", "fgfytr454kk47", "Хороший пользователь. 10/10");<br><br>
-Пополнить баланс:<br>
-UPDATE Users SET balance = 500 WHERE _id= af1224df32dfd;<br><br>
-Отображение всех активных тасок:<br>
+1. Добавление пользователя
+```
+INSERT INTO User (_id, Login, Password, FIO, Balance)
+VALUES ("123", "policy", "qwerty123", "Policy Tribunal", 0);
+```
+2. Добавление комментария
+```
+INSERT INTO Comment (_id, OwnerId, AuthorId, Text)
+VALUES ("123", "af1224df32dfd", "fgfytr454kk47", "Хороший пользователь. 10/10");
+```
+3. Пополнить баланс
+```
+UPDATE Users SET balance = 500 WHERE _id= af1224df32dfd;
+```
+4. Отображение всех активных тасок
+```
 SELECT * FROM Task<br>
-WHERE CurrStatus = 'Active';<br>
+WHERE CurrStatus = 'Active';
+```
 <br>
 
 По сравнению с NoSQL бд, для SQL требуется больше памяти на хранение, которое используется для связи таблиц. Соответственно, темп рост затрат по памяти для SQL модели будет больше, чем для NoSQL.
