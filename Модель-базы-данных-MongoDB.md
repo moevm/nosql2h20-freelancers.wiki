@@ -308,29 +308,9 @@ Total size: 8+8=**16B**
 ```
   MATCH (n:USER) RETURN count(n) as count
 ```
-## Графическое представление модели данных (SQL)
-<img src="https://i.ibb.co/SRCSsWy/Screenshot-5.png" alt="Screenshot-5" border="0">
-
-## Примеры запросов к модели (SQL)
-1. Добавление пользователя
-```
-  INSERT INTO User (_id, Login, Password, FIO, Balance)<br>
-  VALUES ("123", "policy", "qwerty123", "Policy Tribunal", 0);
-```
-2. Найти комментарии, написанные пользователем с id 115
-```
-  SELECT *
-  FROM Comment
-  WHERE (Comment.[_id]=115);
-```
-3. Подсчёт общего числа пользователей
-```
-  SELECT COUNT(*) FROM User
-```
 
 ## Графическое представление модели данных (SQL)
-<img src="https://i.ibb.co/SRCSsWy/Screenshot-5.png" alt="Screenshot-5" border="0">
-
+<img src="https://i.ibb.co/HG0ndjj/jr-FBTJww-Fpg.jpg" alt="jr-FBTJww-Fpg" border="0">
 
 ## Описание назначений коллекций, типов данных и сущностей
 
