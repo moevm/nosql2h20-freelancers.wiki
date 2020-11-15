@@ -214,7 +214,7 @@ db.tasks.update(
 # Модель данных(Neo4j)
 
 ## Графическое представление 
-<img src="https://i.ibb.co/sCgk1rJ/Untitled-Diagram-7.png" alt="Untitled-Diagram-7" border="0">
+<img src="https://i.ibb.co/ZfqQ8zy/Untitled-Diagram-8.png" alt="Untitled-Diagram-8" border="0">
 
 ## Описание назначений коллекций, типов данных и сущностей
 
