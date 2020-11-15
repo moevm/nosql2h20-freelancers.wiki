@@ -310,7 +310,7 @@ Total size: 8+8=**16B**
 ```
 
 ## Графическое представление модели данных (SQL)
-<img src="https://i.ibb.co/HG0ndjj/jr-FBTJww-Fpg.jpg" alt="jr-FBTJww-Fpg" border="0">
+<img src="https://i.ibb.co/Wz6s7C1/image.png" alt="image" border="0">
 
 ## Описание назначений коллекций, типов данных и сущностей
 
